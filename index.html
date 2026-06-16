@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dream Cars</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">DreamCars</div>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#cars">Cars</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="buttons">
+        <button id="loginBtn">Login</button>
+        <button id="registerBtn">Register</button>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="overlay">
+        <h1>Drive Your Dream Car Today</h1>
+        <p>Luxury, Comfort and Performance</p>
+        <a href="#cars" class="hero-btn">Explore Cars</a>
+    </div>
+</section>
+
+<!-- CARS -->
+<section class="cars" id="cars">
+
+<h2>Featured Cars</h2>
+
+<div class="car-container">
+
+<div class="car-card">
+<img src="car1.jpg">
+<h3>BMW M4</h3>
+<p>$60,000</p>
+<button>Buy Now</button>
+</div>
+
+<div class="car-card">
+<img src="carbg1.jpg">
+<h3>Mercedes AMG</h3>
+<p>$75,000</p>
+<button>Buy Now</button>
+</div>
+
+<div class="car-card">
+<img src="abdul.jpg">
+<h3>Audi R8</h3>
+<p>$90,000</p>
+<button>Buy Now</button>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+<div class="about-text">
+<h2>About Us</h2>
+
+<p>
+We provide high quality luxury vehicles
+with affordable financing plans.
+Our mission is to help customers
+find their dream cars easily.
+</p>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+
+<h2>Our Services</h2>
+
+<div class="service-container">
+
+<div class="service">
+<i class="fa-solid fa-car"></i>
+<h3>Car Sales</h3>
+</div>
+
+<div class="service">
+<i class="fa-solid fa-wrench"></i>
+<h3>Maintenance</h3>
+</div>
+
+<div class="service">
+<i class="fa-solid fa-money-bill"></i>
+<h3>Financing</h3>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<form>
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea placeholder="Message"></textarea>
+<button type="submit">Send</button>
+</form>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© Abdul Dream Cars. All Rights Reserved.</p>
+</footer>
+
+<!-- LOGIN POPUP -->
+<div class="popup" id="loginPopup">
+
+<div class="popup-content">
+
+<span class="close">&times;</span>
+
+<h2>Login</h2>
+
+<input type="email" placeholder="Email">
+<input type="password" placeholder="Password">
+
+<button>Login</button>
+
+</div>
+
+</div>
+
+<!-- REGISTER POPUP -->
+<div class="popup" id="registerPopup">
+
+<div class="popup-content">
+
+<span class="close2">&times;</span>
+
+<h2>Register</h2>
+
+<input type="text" placeholder="Full Name">
+<input type="email" placeholder="Email">
+<input type="password" placeholder="Password">
+
+<button>Register</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
